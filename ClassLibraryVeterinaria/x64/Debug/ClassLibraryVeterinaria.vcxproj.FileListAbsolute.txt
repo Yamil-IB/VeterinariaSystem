@@ -1,0 +1,3 @@
+C:\Users\JHAMYL\source\repos\SystemVETERINARIA_v1\ClassLibraryVeterinaria\x64\Debug\ClassLibraryVeterinaria.vcxproj.AssemblyReference.cache
+C:\Users\JHAMYL\Desktop\ING de sistemas\SIS_204\SystemVETERINARIA_v1finally(BackUp)\ClassLibraryVeterinaria\x64\Debug\ClassLibraryVeterinaria.vcxproj.AssemblyReference.cache
+C:\Users\JHAMYL\Desktop\ING de sistemas\MATERIAS\3er semestre\SIS_204 (Estructura de Datos)\SystemVETERINARIA_v1finally(BackUp)\ClassLibraryVeterinaria\x64\Debug\ClassLibraryVeterinaria.vcxproj.AssemblyReference.cache

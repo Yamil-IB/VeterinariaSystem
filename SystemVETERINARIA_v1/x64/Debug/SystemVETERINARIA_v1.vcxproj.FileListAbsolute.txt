@@ -1,0 +1,15 @@
+C:\Users\JHAMYL\source\repos\SystemVETERINARIA_v1\SystemVETERINARIA_v1\x64\Debug\SystemVETERINARIA_v1.vcxproj.AssemblyReference.cache
+C:\Users\JHAMYL\source\repos\SystemVETERINARIA_v1\SystemVETERINARIA_v1\x64\Debug\SystemVETERINARIAv1.FormAcceso.resources
+C:\Users\JHAMYL\source\repos\SystemVETERINARIA_v1\SystemVETERINARIA_v1\x64\Debug\SystemVETERINARIAv1.FormMenu.resources
+C:\Users\JHAMYL\source\repos\SystemVETERINARIA_v1\SystemVETERINARIA_v1\x64\Debug\SystemVETERINARIA_v1.vcxproj.GenerateResource.cache
+C:\Users\JHAMYL\source\repos\SystemVETERINARIA_v1\SystemVETERINARIA_v1\x64\Debug\SystemVE.4F941AE7.Up2Date
+C:\Users\JHAMYL\Desktop\ING de sistemas\SIS_204\SystemVETERINARIA_v1finally(BackUp)\SystemVETERINARIA_v1\x64\Debug\SystemVETERINARIA_v1.vcxproj.AssemblyReference.cache
+C:\Users\JHAMYL\Desktop\ING de sistemas\SIS_204\SystemVETERINARIA_v1finally(BackUp)\SystemVETERINARIA_v1\x64\Debug\SystemVETERINARIAv1.FormAcceso.resources
+C:\Users\JHAMYL\Desktop\ING de sistemas\SIS_204\SystemVETERINARIA_v1finally(BackUp)\SystemVETERINARIA_v1\x64\Debug\SystemVETERINARIAv1.FormMenu.resources
+C:\Users\JHAMYL\Desktop\ING de sistemas\SIS_204\SystemVETERINARIA_v1finally(BackUp)\SystemVETERINARIA_v1\x64\Debug\SystemVETERINARIA_v1.vcxproj.GenerateResource.cache
+C:\Users\JHAMYL\Desktop\ING de sistemas\SIS_204\SystemVETERINARIA_v1finally(BackUp)\SystemVETERINARIA_v1\x64\Debug\SystemVE.4F941AE7.Up2Date
+C:\Users\JHAMYL\Desktop\ING de sistemas\MATERIAS\3er semestre\SIS_204 (Estructura de Datos)\SystemVETERINARIA_v1finally(BackUp)\SystemVETERINARIA_v1\x64\Debug\SystemVETERINARIA_v1.vcxproj.AssemblyReference.cache
+C:\Users\JHAMYL\Desktop\ING de sistemas\MATERIAS\3er semestre\SIS_204 (Estructura de Datos)\SystemVETERINARIA_v1finally(BackUp)\SystemVETERINARIA_v1\x64\Debug\SystemVETERINARIAv1.FormAcceso.resources
+C:\Users\JHAMYL\Desktop\ING de sistemas\MATERIAS\3er semestre\SIS_204 (Estructura de Datos)\SystemVETERINARIA_v1finally(BackUp)\SystemVETERINARIA_v1\x64\Debug\SystemVETERINARIAv1.FormMenu.resources
+C:\Users\JHAMYL\Desktop\ING de sistemas\MATERIAS\3er semestre\SIS_204 (Estructura de Datos)\SystemVETERINARIA_v1finally(BackUp)\SystemVETERINARIA_v1\x64\Debug\SystemVETERINARIA_v1.vcxproj.GenerateResource.cache
+C:\Users\JHAMYL\Desktop\ING de sistemas\MATERIAS\3er semestre\SIS_204 (Estructura de Datos)\SystemVETERINARIA_v1finally(BackUp)\SystemVETERINARIA_v1\x64\Debug\SystemVE.4F941AE7.Up2Date
